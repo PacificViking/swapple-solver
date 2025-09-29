@@ -45,7 +45,7 @@ while q:
         newhist.append(op)
         res = operate(op, matrix)
         if res == target:
-            print(newhist)
+            print("Answer:", newhist)
             sys.exit(0)
 
         if res not in seen:
